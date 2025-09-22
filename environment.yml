@@ -14,7 +14,7 @@ dependencies:
   # - pytorch
   # - torchvision
   # - torchaudio
-  - cudatoolkit=11.8  # Remove if not using GPU
+  # - cudatoolkit=11.8  # Remove if not using GPU
   - gradio
   - jupyterlab
   - ipywidgets
