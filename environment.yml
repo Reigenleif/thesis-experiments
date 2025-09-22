@@ -1,0 +1,29 @@
+name: ml-3d-env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - tensorflow
+  - pytorch
+  - torchvision
+  - torchaudio
+  - cudatoolkit=11.8  # Remove if not using GPU
+  - gradio
+  - jupyterlab
+  - ipywidgets
+  - plotly
+  - open3d
+  - trimesh
+  - pyvista
+  - vtk
+  - pip:
+      - opencascade-python  # OCC Python bindings
+      - vedo  # 3D visualization
+      - pythreejs  # 3D visualization in Jupyter
