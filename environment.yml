@@ -1,4 +1,4 @@
-name: ml-3d-env
+name: cad
 channels:
   - conda-forge
   - defaults
@@ -23,7 +23,10 @@ dependencies:
   - trimesh
   - pyvista
   - vtk
+  - pythonocc-core
   - pip:
-      - opencascade-python  # OCC Python bindings
       - vedo  # 3D visualization
       - pythreejs  # 3D visualization in Jupyter
+      - huggingface_hub
+      - datasets
+      - diffusers
