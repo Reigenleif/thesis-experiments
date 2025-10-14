@@ -75,3 +75,8 @@ ehthumbs.db
 Desktop.ini
 .DS_Store
 Icon?
+
+# Big files / datasets
+cad_json.tar.gz
+cad_vec.tar.gz
+train_val_test_split.json
