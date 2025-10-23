@@ -77,6 +77,8 @@ Desktop.ini
 Icon?
 
 # Big files / datasets
+cad_json/
 cad_json.tar.gz
 cad_vec.tar.gz
+cad_vec/
 train_val_test_split.json
